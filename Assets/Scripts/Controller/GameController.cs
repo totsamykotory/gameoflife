@@ -99,7 +99,7 @@ namespace GameOfLife.Controller
             
             if (simulation != null && simulation.IsGameOver && hudController != null)
             {
-                ShowGameOver();
+                EndPvPGame();
             }
         }
 
